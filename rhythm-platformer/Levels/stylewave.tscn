@@ -1,0 +1,73 @@
+[gd_scene format=4 uid="uid://gth57rxy0i41"]
+
+[ext_resource type="Script" uid="uid://dcungpj8im304" path="res://stylewave.gd" id="1_wcpir"]
+[ext_resource type="PackedScene" uid="uid://dqgsbm57thr0f" path="res://Objects/rhythmblock.tscn" id="2_bs5cl"]
+[ext_resource type="PackedScene" uid="uid://c3wipx2hm47ld" path="res://Objects/gameplay.tscn" id="3_j87bc"]
+[ext_resource type="PackedScene" uid="uid://bh12m60gepgcq" path="res://Objects/death.tscn" id="4_5lf3o"]
+[ext_resource type="PackedScene" uid="uid://bikb1yajeyuqg" path="res://Objects/bounce_wall.tscn" id="5_cpi77"]
+
+[node name="Stylewave" type="Node2D" unique_id=1270257734]
+script = ExtResource("1_wcpir")
+
+[node name="RhythmBlock" parent="." unique_id=596104318 instance=ExtResource("2_bs5cl")]
+position = Vector2(1, 94)
+scale = Vector2(3, 3)
+
+[node name="RhythmBlock2" parent="." unique_id=1342301306 instance=ExtResource("2_bs5cl")]
+position = Vector2(434, -12)
+scale = Vector2(3, 3)
+step = 2
+
+[node name="RhythmBlock3" parent="." unique_id=1070780998 instance=ExtResource("2_bs5cl")]
+position = Vector2(900, -127.00003)
+scale = Vector2(3, 3)
+step = 3
+
+[node name="RhythmBlock4" parent="." unique_id=944479802 instance=ExtResource("2_bs5cl")]
+position = Vector2(1404, -204)
+scale = Vector2(3, 3)
+step = 4
+
+[node name="RhythmBlock5" parent="." unique_id=2141726249 instance=ExtResource("2_bs5cl")]
+position = Vector2(2151, -531)
+scale = Vector2(3, 31.120003)
+step = 5
+
+[node name="RhythmBlock6" parent="." unique_id=1263627750 instance=ExtResource("2_bs5cl")]
+position = Vector2(1352, -879)
+scale = Vector2(3, 32.160004)
+step = 6
+
+[node name="RhythmBlock7" parent="." unique_id=929206639 instance=ExtResource("2_bs5cl")]
+position = Vector2(2152, -1225)
+scale = Vector2(3, 38.120007)
+step = 7
+
+[node name="RhythmBlock8" parent="." unique_id=34860062 instance=ExtResource("2_bs5cl")]
+position = Vector2(1132, -1356)
+scale = Vector2(23.8, 3)
+step = 8
+
+[node name="Gameplay" parent="." unique_id=1366653474 instance=ExtResource("3_j87bc")]
+tile_map_data = PackedByteArray("AADw//P/AAAAAAAAAADw//T/AAAAAAEAAADw//X/AAAAAAIAAADw//b/AAAAAAMAAADx//P/AAABAAAAAADx//T/AAABAAEAAADx//X/AAABAAIAAADx//b/AAABAAMAAADy//P/AAACAAAAAADy//T/AAACAAEAAADy//X/AAACAAIAAADy//b/AAACAAMAAADz//P/AAADAAAAAADz//T/AAADAAEAAADz//X/AAADAAIAAADz//b/AAADAAMAAAA=")
+
+[node name="Death" parent="." unique_id=723488720 instance=ExtResource("4_5lf3o")]
+position = Vector2(1130, -1455)
+scale = Vector2(2.1306374, 9.941907)
+
+[node name="BounceWall" parent="." unique_id=268812571 instance=ExtResource("5_cpi77")]
+position = Vector2(2116, -539)
+direction = "Left"
+waittime = 0.5
+indicationtime = 5.0
+
+[node name="BounceWall2" parent="." unique_id=50071731 instance=ExtResource("5_cpi77")]
+position = Vector2(1384, -881)
+waittime = 0.5
+indicationtime = 5.5
+
+[node name="BounceWall3" parent="." unique_id=851949219 instance=ExtResource("5_cpi77")]
+position = Vector2(2117, -1228)
+direction = "Left"
+waittime = 1.0
+indicationtime = 6.0

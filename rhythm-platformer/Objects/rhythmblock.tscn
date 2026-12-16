@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dqgsbm57thr0f"]
+
+[ext_resource type="Script" uid="uid://61ka20wkhdwv" path="res://Objects/rhythmblock.gd" id="1_65p36"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yf5fn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+
+[node name="RhythmBlock" type="StaticBody2D" unique_id=596104318]
+script = ExtResource("1_65p36")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1279029230]
+scale = Vector2(20, 20)
+mesh = SubResource("BoxMesh_yf5fn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1276839029]
+visible = false
+shape = SubResource("RectangleShape2D_g4v7s")

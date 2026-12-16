@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bh12m60gepgcq"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
+
+[node name="Death" type="StaticBody2D" unique_id=723488720]
+collision_layer = 2
+collision_mask = 2
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1435930823]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(20, 20)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=586893505]
+shape = SubResource("RectangleShape2D_d0u6y")

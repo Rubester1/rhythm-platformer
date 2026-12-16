@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bhrtqrh6ardtj"]
+
+[ext_resource type="Script" uid="uid://ly4pjatxh1j1" path="res://Objects/jump_orb.gd" id="1_tmgdf"]
+[ext_resource type="Texture2D" uid="uid://bjw8bmp1cek5n" path="res://Textures/Ring.png" id="2_33j01"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_57qmd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yf5fn"]
+
+[node name="JumpOrb" type="StaticBody2D" unique_id=2090137859]
+scale = Vector2(5, 5)
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_tmgdf")
+usabletime = 0.5
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1495285735]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(0, 2.8610232e-06)
+scale = Vector2(20.022678, 20.000004)
+mesh = SubResource("SphereMesh_57qmd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1940465090]
+visible = false
+shape = SubResource("CircleShape2D_yf5fn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=424277812]
+offset_right = 200.0
+offset_bottom = 200.0
+scale = Vector2(0.2, 0.2)
+offset_transform_enabled = true
+offset_transform_position = Vector2(-100, -100)
+texture = ExtResource("2_33j01")
+
+[node name="Label" type="Label" parent="." unique_id=1945430603]
+offset_right = 27.0
+offset_bottom = 67.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-13.5, -33.5)
+offset_transform_scale = Vector2(0.25, 0.25)
+theme_override_font_sizes/font_size = 48
+text = "5"
+horizontal_alignment = 1

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c2k7ltae2qs0i"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_sqogx"]
+
+[node name="Fake Wall" type="MeshInstance2D" unique_id=559760189]
+mesh = SubResource("BoxMesh_sqogx")

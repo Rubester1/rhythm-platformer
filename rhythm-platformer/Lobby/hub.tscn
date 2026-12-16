@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dxmhgdh13hguy"]
+
+[ext_resource type="Script" uid="uid://c32b8io41sxcr" path="res://Lobby/hub.gd" id="1_njhc5"]
+[ext_resource type="PackedScene" uid="uid://dbjnnhqq8di7e" path="res://Player/player.tscn" id="2_4hfse"]
+
+[sub_resource type="Sky" id="Sky_yf5fn"]
+
+[sub_resource type="Environment" id="Environment_03duo"]
+background_mode = 1
+background_color = Color(0.30659592, 0.516853, 1, 1)
+sky = SubResource("Sky_yf5fn")
+
+[node name="Hub" type="Node2D" unique_id=1536515386]
+script = ExtResource("1_njhc5")
+
+[node name="Player" parent="." unique_id=1293230923 instance=ExtResource("2_4hfse")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=102628301]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1024485046]
+environment = SubResource("Environment_03duo")

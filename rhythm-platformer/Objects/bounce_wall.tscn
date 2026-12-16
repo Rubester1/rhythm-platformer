@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bikb1yajeyuqg"]
+
+[ext_resource type="Script" uid="uid://bemp2q0dkkufc" path="res://Objects/bounce_wall.gd" id="1_pa2r7"]
+[ext_resource type="Texture2D" uid="uid://bjw8bmp1cek5n" path="res://Textures/Ring.png" id="2_6w8xr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(16, 294)
+
+[node name="BounceWall" type="StaticBody2D" unique_id=268812571]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_pa2r7")
+indicationtime = 0.5
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=323502417]
+modulate = Color(0.38431373, 0.7764706, 1, 1)
+scale = Vector2(10, 300)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1293871582]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=54974965]
+offset_left = -41.999996
+offset_top = -41.999996
+offset_right = 577.99994
+offset_bottom = 577.99994
+scale = Vector2(0.2, 0.2)
+offset_transform_enabled = true
+offset_transform_position = Vector2(-100, -100)
+texture = ExtResource("2_6w8xr")
+
+[node name="Label" type="Label" parent="." unique_id=1201332502]
+visible = false
+offset_right = 27.0
+offset_bottom = 67.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-13.5, -33.5)
+offset_transform_scale = Vector2(0.25, 0.25)
+theme_override_font_sizes/font_size = 48
+text = "5"
+horizontal_alignment = 1
+
+[node name="BounceWall" type="Area2D" parent="." unique_id=834169833]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BounceWall" unique_id=68163349]
+visible = false
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[connection signal="body_entered" from="BounceWall" to="." method="_on_bounce_wall_body_entered"]
+[connection signal="body_exited" from="BounceWall" to="." method="_on_bounce_wall_body_exited"]

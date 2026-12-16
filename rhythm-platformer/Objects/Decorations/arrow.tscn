@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://brxy2jylh05bg"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_yf5fn"]
+
+[node name="Arrow" type="Node2D" unique_id=831258682]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=56737452]
+modulate = Color(0.2901961, 0.5372549, 0.38431373, 1)
+scale = Vector2(300, 52.000004)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=404872872]
+modulate = Color(0.2901961, 0.5372549, 0.38431373, 1)
+position = Vector2(179.61539, 1.0221751e-06)
+rotation = -1.5707964
+scale = Vector2(218.92314, 173.02577)
+mesh = SubResource("PrismMesh_yf5fn")

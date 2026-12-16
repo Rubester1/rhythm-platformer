@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://baaawy2827t25"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_tbgkb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l2rye"]
+
+[node name="win" type="StaticBody2D" unique_id=1835895231]
+collision_layer = 16
+collision_mask = 16
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1416084370]
+modulate = Color(0.4862745, 1, 0.5019608, 0.42745098)
+scale = Vector2(20, 20)
+mesh = SubResource("BoxMesh_tbgkb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1395388837]
+shape = SubResource("RectangleShape2D_l2rye")
