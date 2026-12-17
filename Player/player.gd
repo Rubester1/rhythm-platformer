@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+class_name Player
+
 const SPEED = 900.0
 const JUMP_VELOCITY = -1440.0
 var gravity = Vector2(0, 980)
@@ -20,6 +22,10 @@ var canjump: bool = false
 var currentobject = null
 var bouncewall: bool = false
 
+var invincible: bool = false
+var inf_jump: bool = false
+var fly: bool = false
+
 @warning_ignore("unused_parameter")
 
 func _physics_process(delta: float) -> void:
@@ -37,7 +43,7 @@ func _physics_process(delta: float) -> void:
 		
 		
 	# Handle jump.
-	if Input.is_action_pressed("Jump") and coyote_timer > 0.0:
+	if Input.is_action_pressed("Jump") and (coyote_timer > 0.0 or inf_jump):
 		velocity.y = JUMP_VELOCITY
 		coyote_timer = 0.0
 	
@@ -65,9 +71,18 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _on_death_hitbox_body_entered(_body: Node2D) -> void:
-	reset()
+	if not invincible:
+		reset()
 
 func reset(winner: bool = false):
+	get_tree().paused = false
+	Engine.time_scale = 1.0
+	invincible = false
+	inf_jump = false
+	fly = false
+	
+	SignalBus.reset.emit()
+	print("broadcasted")
 	print("reset")
 	hub.loadlevel(lobby)
 	ui.showMenuButtons()

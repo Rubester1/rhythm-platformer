@@ -11,7 +11,6 @@ var currentlevel
 
 @onready var player = $"Player"
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	currentlevel = lobby.instantiate()
@@ -22,7 +21,6 @@ func loadlevel(level):
 	currentlevel = level.instantiate()
 	add_child(currentlevel)
 	player.global_position = Vector2(0,0)
-	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:

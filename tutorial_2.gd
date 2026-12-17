@@ -69,7 +69,7 @@ func _on_lever_2_onsignal() -> void:
 	tween.kill()
 	await get_tree().create_timer(0.01).timeout
 	var tween3 = create_tween()
-	tween3.tween_property($Death, "position:y", 0, 12)
+	tween3.tween_property($Death, "position:y", 0, 11)
 	print("moving lava down")
 	await tween3.finished
 	print("done moving lava down")

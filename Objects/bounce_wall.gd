@@ -9,14 +9,19 @@ var hasplayer: bool = false
 
 @onready var label = $"Label"
 @onready var ring = $"TextureRect"
-@onready var player = get_tree().get_root().get_node("Hub").get_node("Player")
+@onready var player = get_tree().get_root().get_node("Hub/Player")
+@onready var musicPlayer: AudioStreamPlayer = player.get_node("../AudioStreamPlayer")
+
+var songtime
+signal start_working
 
 func _ready() -> void:
 	label.text = str(uses)
 	$CollisionShape2D.disabled = true
 	$MeshInstance2D.modulate.a = 0.5
 	print("summoned")
-	await get_tree().create_timer(waittime).timeout
+	
+	await start_working
 	
 	print("tweened")
 	var tween = create_tween()
@@ -89,6 +94,13 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	label.text = str(uses)
+	var stop: bool = false
+	
+	songtime = musicPlayer.get_playback_position() + AudioServer.get_time_since_last_mix() - AudioServer.get_output_latency()
+	
+	if songtime >= waittime and not stop:
+		stop = true
+		start_working.emit()
 
 func _on_bounce_wall_body_entered(_body: Node2D) -> void:
 	hasplayer = true

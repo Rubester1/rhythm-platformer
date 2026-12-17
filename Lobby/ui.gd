@@ -9,21 +9,27 @@ extends Control
 
 @onready var menuButtons = $"Menu Buttons"
 @onready var levelSelect = $"Level Select"
-@onready var practiceTools = $"Menu Buttons/HBoxContainer/Practice Tools"
+@onready var practiceToolsButton = $"Menu Buttons/HBoxContainer/Practice Tools"
+@onready var practiceToolsSection = $"Practice Tools"
 @onready var player = get_parent().get_parent()
 @onready var hub = player.get_parent()
-@onready var musicPlayer = hub.get_node("AudioStreamPlayer")
+@onready var musicPlayer: AudioStreamPlayer = hub.get_node("AudioStreamPlayer")
 
 var ouroboros = preload("res://Music/Ouroboros.mp3")
-
-signal practicetools
 
 func showMenuButtons():
 	menuButtons.visible = true
 
+func reset():
+	print("received")
+	practiceToolsSection.visible = false
+
 func _ready() -> void:
 	menuButtons.visible = true
 	levelSelect.visible = false
+	practiceToolsSection.visible = false
+	
+	SignalBus.reset.connect(reset)
 
 func _on_load_level_pressed() -> void:
 	menuButtons.visible = false
@@ -32,8 +38,6 @@ func _on_load_level_pressed() -> void:
 func _on_close_levels_pressed() -> void:
 	menuButtons.visible = true
 	levelSelect.visible = false
-
-
 
 func _on_testlevel_pressed() -> void:
 	menuButtons.visible = false
@@ -52,8 +56,8 @@ func _on_tutorial_pressed() -> void:
 func _on_ttutorial_2_pressed() -> void:
 	menuButtons.visible = false
 	levelSelect.visible = false
-	#if practiceTools.button_pressed:
-	#	practicetools.emit()
+	if practiceToolsButton.button_pressed:
+		practiceToolsSection.visible = true
 	hub.loadlevel(ttutorial2)
 
 func _on_level_1_pressed() -> void:
@@ -63,10 +67,23 @@ func _on_level_1_pressed() -> void:
 func _on_level_2_pressed() -> void:
 	menuButtons.visible = false
 	levelSelect.visible = false
-	#if practiceTools.button_pressed:
-	#	practicetools.emit()
+	if practiceToolsButton.button_pressed:
+		practiceToolsSection.visible = true
 	hub.loadlevel(stylewave)
 
+func _on_back_to_lobby_pressed() -> void:
+	player.reset()
 
+func _on_invincibility_toggled(toggled_on: bool) -> void:
+	player.invincible = toggled_on
 
-	
+func _on_inf_jump_toggled(toggled_on: bool) -> void:
+	player.inf_jump = toggled_on
+
+func _on_pause_timelines_toggled(toggled_on: bool) -> void:
+	hub.get_tree().paused = toggled_on
+
+func _on_slow_time_toggled(toggled_on: bool) -> void:
+	match toggled_on:
+		true: Engine.time_scale = 0.5; musicPlayer.pitch_scale = 0.5
+		false: Engine.time_scale = 1.0; musicPlayer.pitch_scale = 1.0

@@ -9,6 +9,7 @@ default_font_size = 48
 default_font_size = 48
 
 [node name="UI" type="Control" unique_id=305689854]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -42,6 +43,7 @@ text = "Practice Tools"
 [node name="Play Together" type="Button" parent="Menu Buttons/HBoxContainer" unique_id=2122030521]
 custom_minimum_size = Vector2(350, 80)
 layout_mode = 2
+disabled = true
 text = "Play Together"
 
 [node name="Level Select" type="Control" parent="." unique_id=25719451]
@@ -59,12 +61,36 @@ theme = SubResource("Theme_yf5fn")
 [node name="ColorRect" type="ColorRect" parent="Level Select/CenterContainer" unique_id=1209863033]
 custom_minimum_size = Vector2(1100, 700)
 layout_mode = 2
-color = Color(0.67058825, 1, 1, 0.34117648)
+color = Color(0.67058825, 1, 1, 0.6745098)
 
 [node name="GridContainer" type="GridContainer" parent="Level Select/CenterContainer" unique_id=1155476230]
 custom_minimum_size = Vector2(1000, 600)
 layout_mode = 2
 columns = 5
+
+[node name="ttutorial2" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=75593182]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+text = "Up Top"
+
+[node name="Stylewave" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=2027134973]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+disabled = true
+text = "Style
+wave"
+
+[node name="tutorial" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=630121629]
+visible = false
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+text = "Tutorial"
+
+[node name="level1" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=970459596]
+visible = false
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+text = "Level 1"
 
 [node name="testlevel" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=2113209071]
 visible = false
@@ -73,41 +99,88 @@ layout_mode = 2
 text = "Test
 Level"
 
-[node name="tutorial" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=630121629]
-custom_minimum_size = Vector2(200, 200)
-layout_mode = 2
-text = "Tutorial"
-
-[node name="ttutorial2" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=75593182]
-custom_minimum_size = Vector2(200, 200)
-layout_mode = 2
-text = "Up Top"
-
-[node name="level1" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=970459596]
-visible = false
-custom_minimum_size = Vector2(200, 200)
-layout_mode = 2
-text = "Level 1"
-
-[node name="Stylewave" type="Button" parent="Level Select/CenterContainer/GridContainer" unique_id=2027134973]
-custom_minimum_size = Vector2(200, 200)
-layout_mode = 2
-text = "Style
-wave"
-
 [node name="CloseLevels" type="Button" parent="Level Select" unique_id=1867228231]
 layout_mode = 0
-offset_left = 1443.0
-offset_top = 195.0
-offset_right = 1505.0
-offset_bottom = 270.0
+offset_left = 1429.0
+offset_top = 196.0
+offset_right = 1504.0
+offset_bottom = 271.0
 theme_override_font_sizes/font_size = 48
 text = " X "
 
+[node name="Practice Tools" type="Control" parent="." unique_id=2053286231]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CenterContainer" type="CenterContainer" parent="Practice Tools" unique_id=2105685396]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_top = 700.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_yf5fn")
+
+[node name="ColorRect" type="ColorRect" parent="Practice Tools/CenterContainer" unique_id=1185097268]
+custom_minimum_size = Vector2(1065, 250)
+layout_mode = 2
+color = Color(0.5411765, 0.8784314, 0.64705884, 0.9529412)
+
+[node name="GridContainer" type="GridContainer" parent="Practice Tools/CenterContainer" unique_id=839109881]
+custom_minimum_size = Vector2(1000, 200)
+layout_mode = 2
+columns = 5
+
+[node name="Back to Lobby" type="Button" parent="Practice Tools/CenterContainer/GridContainer" unique_id=719324223]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+text = "Back to
+Lobby"
+
+[node name="Invincibility" type="Button" parent="Practice Tools/CenterContainer/GridContainer" unique_id=1088878280]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+toggle_mode = true
+text = "Invinci-
+
+bility"
+
+[node name="Inf Jump" type="Button" parent="Practice Tools/CenterContainer/GridContainer" unique_id=1147714459]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+toggle_mode = true
+text = "Inf Jump"
+
+[node name="Pause Timelines" type="Button" parent="Practice Tools/CenterContainer/GridContainer" unique_id=315184060]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+toggle_mode = true
+text = "Pause
+Events"
+
+[node name="Slow Time" type="Button" parent="Practice Tools/CenterContainer/GridContainer" unique_id=578998290]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+toggle_mode = true
+text = "Slow
+TIme"
+
+[node name="Fly" type="Button" parent="Practice Tools/CenterContainer/GridContainer" unique_id=1395400965]
+visible = false
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+toggle_mode = true
+text = "Fly"
+
 [connection signal="pressed" from="Menu Buttons/HBoxContainer/Load Level" to="." method="_on_load_level_pressed"]
-[connection signal="pressed" from="Level Select/CenterContainer/GridContainer/testlevel" to="." method="_on_testlevel_pressed"]
-[connection signal="pressed" from="Level Select/CenterContainer/GridContainer/tutorial" to="." method="_on_tutorial_pressed"]
 [connection signal="pressed" from="Level Select/CenterContainer/GridContainer/ttutorial2" to="." method="_on_ttutorial_2_pressed"]
-[connection signal="pressed" from="Level Select/CenterContainer/GridContainer/level1" to="." method="_on_level_1_pressed"]
 [connection signal="pressed" from="Level Select/CenterContainer/GridContainer/Stylewave" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="Level Select/CenterContainer/GridContainer/tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="Level Select/CenterContainer/GridContainer/level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="Level Select/CenterContainer/GridContainer/testlevel" to="." method="_on_testlevel_pressed"]
 [connection signal="pressed" from="Level Select/CloseLevels" to="." method="_on_close_levels_pressed"]
+[connection signal="pressed" from="Practice Tools/CenterContainer/GridContainer/Back to Lobby" to="." method="_on_back_to_lobby_pressed"]
+[connection signal="toggled" from="Practice Tools/CenterContainer/GridContainer/Invincibility" to="." method="_on_invincibility_toggled"]
+[connection signal="toggled" from="Practice Tools/CenterContainer/GridContainer/Inf Jump" to="." method="_on_inf_jump_toggled"]
+[connection signal="toggled" from="Practice Tools/CenterContainer/GridContainer/Pause Timelines" to="." method="_on_pause_timelines_toggled"]
+[connection signal="toggled" from="Practice Tools/CenterContainer/GridContainer/Slow Time" to="." method="_on_slow_time_toggled"]

@@ -18,6 +18,7 @@ config/icon="res://Textures/icon.svg"
 [autoload]
 
 Rhythm="*uid://dt6xobuguck02"
+SignalBus="*uid://djj63405ksl7r"
 
 [display]
 

@@ -12,17 +12,18 @@ size = Vector2(20, 50)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 
 [node name="Player" type="CharacterBody2D" unique_id=1293230923]
+process_mode = 3
 scale = Vector2(4.99, 4.99)
 script = ExtResource("1_4flbx")
 
 [node name="Body" type="MeshInstance2D" parent="." unique_id=1193852648]
-modulate = Color(0.63529414, 0.7372549, 1, 1)
+modulate = Color(0.63529414, 0.47843137, 1, 1)
 position = Vector2(0, 9.994989)
 scale = Vector2(1, 0.6002004)
 mesh = SubResource("BoxMesh_g4v7s")
 
 [node name="Head" type="MeshInstance2D" parent="." unique_id=1531608145]
-modulate = Color(0.5686275, 0.8352941, 0.78431374, 1)
+modulate = Color(0.625514, 0.61510456, 0.9999992, 1)
 position = Vector2(0, -15.005011)
 scale = Vector2(1, 0.39979956)
 mesh = SubResource("BoxMesh_g4v7s")
