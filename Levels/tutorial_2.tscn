@@ -156,113 +156,6 @@ rotation = -1.5707964
 scale = Vector2(7.5759993, 0.9999976)
 step = 8
 
-[node name="Labels" type="Node2D" parent="." unique_id=1904250710]
-
-[node name="Label2" parent="Labels" unique_id=1180911802 instance=ExtResource("5_7gpi1")]
-offset_left = -280.0
-offset_top = -118.0
-offset_right = 280.0
-offset_bottom = 149.0
-theme_override_font_sizes/font_size = 96
-text = "  W/^  
-A/<  S/v  D/>"
-
-[node name="Label6" parent="Labels" unique_id=522298250 instance=ExtResource("5_7gpi1")]
-offset_left = 1893.0
-offset_top = -2440.0
-offset_right = 2453.0
-offset_bottom = -2173.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label18" parent="Labels" unique_id=1194043686 instance=ExtResource("5_7gpi1")]
-offset_left = 1665.0
-offset_top = -4825.0
-offset_right = 2225.0
-offset_bottom = -4558.0
-theme_override_font_sizes/font_size = 96
-text = "Z/E/Q/LMB"
-
-[node name="Label20" parent="Labels" unique_id=593704587 instance=ExtResource("5_7gpi1")]
-offset_left = 1615.0
-offset_top = -3658.0
-offset_right = 2032.0
-offset_bottom = -3497.0
-theme_override_font_sizes/font_size = 48
-text = "ur fried"
-
-[node name="Label19" parent="Labels" unique_id=1502447465 instance=ExtResource("5_7gpi1")]
-offset_left = 2245.0
-offset_top = -8299.0
-offset_right = 2805.0
-offset_bottom = -8032.0
-theme_override_font_sizes/font_size = 96
-text = "Z/E/Q/LMB"
-
-[node name="Label7" parent="Labels" unique_id=1910093995 instance=ExtResource("5_7gpi1")]
-offset_left = 3454.0
-offset_top = -3916.0
-offset_right = 4014.0
-offset_bottom = -3649.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label8" parent="Labels" unique_id=435167855 instance=ExtResource("5_7gpi1")]
-offset_left = 3636.0
-offset_top = -4008.0
-offset_right = 4196.0
-offset_bottom = -3741.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label14" parent="Labels" unique_id=479805594 instance=ExtResource("5_7gpi1")]
-offset_left = 1478.0
-offset_top = -2015.0
-offset_right = 2038.0
-offset_bottom = -1748.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label15" parent="Labels" unique_id=1884657690 instance=ExtResource("5_7gpi1")]
-offset_left = 1472.0
-offset_top = -2229.0
-offset_right = 2032.0
-offset_bottom = -1962.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label16" parent="Labels" unique_id=1873515111 instance=ExtResource("5_7gpi1")]
-offset_left = 1471.0
-offset_top = -2431.0
-offset_right = 2031.0
-offset_bottom = -2164.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label17" parent="Labels" unique_id=1427363477 instance=ExtResource("5_7gpi1")]
-offset_left = 1477.0
-offset_top = -2660.0
-offset_right = 2037.0
-offset_bottom = -2393.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label9" parent="Labels" unique_id=1424273734 instance=ExtResource("5_7gpi1")]
-offset_left = 3824.0
-offset_top = -4106.0
-offset_right = 4384.0
-offset_bottom = -3839.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
-[node name="Label10" parent="Labels" unique_id=1056862128 instance=ExtResource("5_7gpi1")]
-offset_left = 3981.0
-offset_top = -4209.0
-offset_right = 4541.0
-offset_bottom = -3942.0
-theme_override_font_sizes/font_size = 96
-text = "S/v"
-
 [node name="Bounce Walls" type="Node2D" parent="." unique_id=844007503]
 
 [node name="BounceWall3" parent="Bounce Walls" unique_id=1868488635 instance=ExtResource("3_6i6ra")]
@@ -274,13 +167,13 @@ indicationtime = 1.0
 [node name="BounceWall4" parent="Bounce Walls" unique_id=2042150285 instance=ExtResource("3_6i6ra")]
 position = Vector2(6856, -6489)
 direction = "Left"
-waittime = 38.1
+waittime = 38.15
 indicationtime = 1.0
 
 [node name="BounceWall5" parent="Bounce Walls" unique_id=1457224700 instance=ExtResource("3_6i6ra")]
 position = Vector2(6856, -6690)
 direction = "Left"
-waittime = 38.2
+waittime = 38.3
 indicationtime = 1.0
 
 [node name="BounceWall6" parent="Bounce Walls" unique_id=1295812570 instance=ExtResource("3_6i6ra")]
@@ -537,9 +430,124 @@ scale = Vector2(2, 2)
 reusable = false
 
 [node name="Lever3" parent="Levers" unique_id=670301923 instance=ExtResource("9_7gpi1")]
-position = Vector2(1687, -4647)
+position = Vector2(1687, -4681)
 scale = Vector2(2, 2)
 reusable = false
+
+[node name="Labels" type="Node2D" parent="." unique_id=1904250710]
+
+[node name="Label2" parent="Labels" unique_id=1180911802 instance=ExtResource("5_7gpi1")]
+offset_left = -280.0
+offset_top = -118.0
+offset_right = 280.0
+offset_bottom = 149.0
+theme_override_font_sizes/font_size = 96
+text = "  W/^  
+A/<  S/v  D/>"
+
+[node name="Label6" parent="Labels" unique_id=522298250 instance=ExtResource("5_7gpi1")]
+offset_left = 1893.0
+offset_top = -2440.0
+offset_right = 2453.0
+offset_bottom = -2173.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label18" parent="Labels" unique_id=1194043686 instance=ExtResource("5_7gpi1")]
+offset_left = 1665.0
+offset_top = -4859.0
+offset_right = 2225.0
+offset_bottom = -4592.0
+theme_override_font_sizes/font_size = 96
+text = "Z/E/Q/LMB"
+
+[node name="Label20" parent="Labels" unique_id=593704587 instance=ExtResource("5_7gpi1")]
+offset_left = 1592.0
+offset_top = -3847.0
+offset_right = 2009.0
+offset_bottom = -3686.0
+theme_override_font_sizes/font_size = 48
+text = "ur fried"
+
+[node name="Label19" parent="Labels" unique_id=1502447465 instance=ExtResource("5_7gpi1")]
+offset_left = 2245.0
+offset_top = -8299.0
+offset_right = 2805.0
+offset_bottom = -8032.0
+theme_override_font_sizes/font_size = 96
+text = "Z/E/Q/LMB"
+
+[node name="Label21" parent="Labels" unique_id=1754303111 instance=ExtResource("5_7gpi1")]
+offset_left = 5550.0
+offset_top = -7467.0
+offset_right = 6051.0
+offset_bottom = -7288.0
+theme_override_font_sizes/font_size = 48
+text = "Z/E/Q/LMB"
+
+[node name="Label7" parent="Labels" unique_id=1910093995 instance=ExtResource("5_7gpi1")]
+offset_left = 3454.0
+offset_top = -3916.0
+offset_right = 4014.0
+offset_bottom = -3649.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label8" parent="Labels" unique_id=435167855 instance=ExtResource("5_7gpi1")]
+offset_left = 3636.0
+offset_top = -4008.0
+offset_right = 4196.0
+offset_bottom = -3741.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label14" parent="Labels" unique_id=479805594 instance=ExtResource("5_7gpi1")]
+offset_left = 1478.0
+offset_top = -2015.0
+offset_right = 2038.0
+offset_bottom = -1748.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label15" parent="Labels" unique_id=1884657690 instance=ExtResource("5_7gpi1")]
+offset_left = 1472.0
+offset_top = -2229.0
+offset_right = 2032.0
+offset_bottom = -1962.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label16" parent="Labels" unique_id=1873515111 instance=ExtResource("5_7gpi1")]
+offset_left = 1471.0
+offset_top = -2431.0
+offset_right = 2031.0
+offset_bottom = -2164.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label17" parent="Labels" unique_id=1427363477 instance=ExtResource("5_7gpi1")]
+offset_left = 1477.0
+offset_top = -2660.0
+offset_right = 2037.0
+offset_bottom = -2393.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label9" parent="Labels" unique_id=1424273734 instance=ExtResource("5_7gpi1")]
+offset_left = 3824.0
+offset_top = -4106.0
+offset_right = 4384.0
+offset_bottom = -3839.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
+
+[node name="Label10" parent="Labels" unique_id=1056862128 instance=ExtResource("5_7gpi1")]
+offset_left = 3981.0
+offset_top = -4209.0
+offset_right = 4541.0
+offset_bottom = -3942.0
+theme_override_font_sizes/font_size = 96
+text = "S/v"
 
 [node name="win" parent="." unique_id=1835895231 instance=ExtResource("10_ukqjx")]
 position = Vector2(925, -8600)

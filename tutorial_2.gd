@@ -55,7 +55,7 @@ func _ready() -> void:
 		death,
 		"position:y",
 		-8030.0,
-		19.25
+		19
 	)
 	
 
