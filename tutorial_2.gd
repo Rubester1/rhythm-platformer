@@ -39,10 +39,10 @@ func _ready() -> void:
 		death,
 		"position:y",
 		-3600.0,
-		5
+		6
 	)
 	
-	await get_tree().create_timer(1.0).timeout
+	await get_tree().create_timer(3.5).timeout
 	
 	await Rhythm.stepscycled
 	Rhythm.notes_pace = "1/4"

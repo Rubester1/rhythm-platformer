@@ -177,9 +177,9 @@ layout_mode = 0
 offset_right = 62.0
 offset_bottom = 45.0
 offset_transform_enabled = true
-offset_transform_position = Vector2(1848, 990)
+offset_transform_position = Vector2(1813, 1013)
 theme_override_font_sizes/font_size = 32
-text = "v0.1"
+text = "v0.1.1"
 
 [connection signal="pressed" from="Menu Buttons/HBoxContainer/Load Level" to="." method="_on_load_level_pressed"]
 [connection signal="pressed" from="Level Select/CenterContainer/GridContainer/ttutorial2" to="." method="_on_ttutorial_2_pressed"]
