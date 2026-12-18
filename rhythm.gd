@@ -11,7 +11,7 @@ signal stepscycled()
 # Eighth note = 0.125 or 1/8
 var note_multiplier: float = 1
 var wait_time
-var thisstep = 1
+var thisstep = 0
 var audiooffset = 0.6
 var audiostreamplayer: AudioStreamPlayer = null
 # = get_tree().get_root().get_node("Hub").get_node("AudioStreamPlayer")

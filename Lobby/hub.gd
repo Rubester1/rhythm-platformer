@@ -17,6 +17,7 @@ func _ready() -> void:
 	add_child(currentlevel)
 
 func loadlevel(level):
+	Rhythm.thisstep = 0
 	currentlevel.queue_free()
 	currentlevel = level.instantiate()
 	add_child(currentlevel)

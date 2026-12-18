@@ -14,6 +14,23 @@ Bugfixes
 - Fixed player getting jammed inside of the floor in the lobby
 - Fixed many issues related to the practice tools
 
+v0.1.1 - Quick fixes
+
+Small Changes
+- Added another silly into Up Top
+- Nerfed lava speed in the middle of the level
+
+Bugfixes
+- Hopefully fixed the blocks speeding up too early
+- Fixed a softlock in Up Top
+
+v0.1.2
+- Hopefully fixed desyncing with the rhythm blocks upon level load
+- Changed the visual of all death objects to distinguish them from red rhythm blocks
+- Renamed the "Load Level" button to "Play Level" because it makes more sense for the player that way
+- Changed some of Up Top's gameplay
+
+
 
 changes to make v0.2 - Visual Update
 
@@ -23,13 +40,13 @@ Main Changes
 - Added a new level
 
 Small Changes
-- Renamed the "Load Level" button to "Play Level" because it makes more sense for the player that way
 - Added a few vfx to Up Top to spice things up
 - Added particles to make movement feel better
 - Added a customization button that lets you customize your character
+- Added Emotes
 
 Bugfixes
-- 
+
 
 v0.3 - Multiplayer
 - Multiplayer

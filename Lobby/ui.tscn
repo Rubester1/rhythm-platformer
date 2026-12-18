@@ -32,7 +32,7 @@ theme_override_constants/separation = 150
 [node name="Load Level" type="Button" parent="Menu Buttons/HBoxContainer" unique_id=86802429]
 custom_minimum_size = Vector2(350, 80)
 layout_mode = 2
-text = "Load Level"
+text = "Play Level"
 
 [node name="Practice Tools" type="Button" parent="Menu Buttons/HBoxContainer" unique_id=1712861004]
 custom_minimum_size = Vector2(350, 80)
@@ -179,7 +179,7 @@ offset_bottom = 45.0
 offset_transform_enabled = true
 offset_transform_position = Vector2(1813, 1013)
 theme_override_font_sizes/font_size = 32
-text = "v0.1.1"
+text = "v0.1.2"
 
 [connection signal="pressed" from="Menu Buttons/HBoxContainer/Load Level" to="." method="_on_load_level_pressed"]
 [connection signal="pressed" from="Level Select/CenterContainer/GridContainer/ttutorial2" to="." method="_on_ttutorial_2_pressed"]

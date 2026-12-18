@@ -8,10 +8,22 @@
 collision_layer = 2
 collision_mask = 2
 
-[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1435930823]
-modulate = Color(1, 0, 0, 1)
-scale = Vector2(20, 20)
+[node name="Outline" type="MeshInstance2D" parent="." unique_id=251228267]
+modulate = Color(1, 0.7461303, 0.7116518, 1)
+position = Vector2(0, -1.3113021e-06)
+scale = Vector2(20, 19.999996)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="Fill" type="MeshInstance2D" parent="." unique_id=1435930823]
+modulate = Color(1, 0.55442065, 0.5077007, 1)
+scale = Vector2(19, 19)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="Fill2" type="MeshInstance2D" parent="." unique_id=1291672868]
+modulate = Color(1, 0.3372549, 0.3019608, 1)
+scale = Vector2(18, 18)
 mesh = SubResource("BoxMesh_g4v7s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=586893505]
+visible = false
 shape = SubResource("RectangleShape2D_d0u6y")
