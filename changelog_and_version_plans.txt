@@ -1,0 +1,25 @@
+changes made v0.1 - Gameplay Update!
+- Overhauled physics
+- Nerfed lava speed in the final section
+- Overhauled wall sliding to be less annoying, you now have to hold the interact button while against a wall to perform one
+- Made some changes to Up Top's gameplay
+- Fixed player getting jammed inside of the floor in the lobby
+- Fixed many issues related to the practice tools mode
+- Added a silly into Up Top
+- Added a version number in the corner
+- Renamed the "Load Level" button to "Play Level" because it makes more sense for the player that way
+
+changes to make v0.2 - Visual Update
+- Added a few vfx to Up Top to spice things up
+- Added particles to make movement feel better
+- Added a changelog tab in the lobby so you can view the game's history easily
+- Added a customization button that lets you customize your character
+- Added a new level
+
+v0.3 - Multiplayer
+- Multiplayer
+- Added a new level
+
+v0.4 - Decoration update
+- Decorated all previous levels
+- Added a new level

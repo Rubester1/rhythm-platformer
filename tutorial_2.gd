@@ -39,7 +39,7 @@ func _ready() -> void:
 		death,
 		"position:y",
 		-3600.0,
-		4.5
+		5
 	)
 	
 	await get_tree().create_timer(1.0).timeout
@@ -55,7 +55,7 @@ func _ready() -> void:
 		death,
 		"position:y",
 		-8030.0,
-		18
+		19.25
 	)
 	
 
@@ -70,6 +70,10 @@ func _on_lever_2_onsignal() -> void:
 	await get_tree().create_timer(0.01).timeout
 	var tween3 = create_tween()
 	tween3.tween_property($Death, "position:y", 0, 11)
-	print("moving lava down")
+	#print("moving lava down")
 	await tween3.finished
-	print("done moving lava down")
+	#print("done moving lava down")
+
+
+func _on_lever_3_onsignal() -> void:
+	var _falltween: Tweener = create_tween().tween_property($Death3, "position:y", -4000, 0.5).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)

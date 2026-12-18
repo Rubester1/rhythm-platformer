@@ -11,7 +11,8 @@ extends Control
 @onready var levelSelect = $"Level Select"
 @onready var practiceToolsButton = $"Menu Buttons/HBoxContainer/Practice Tools"
 @onready var practiceToolsSection = $"Practice Tools"
-@onready var player = get_parent().get_parent()
+@onready var practiceToolsSettings = practiceToolsSection.get_node("CenterContainer/GridContainer")
+@onready var player = get_node("../..")
 @onready var hub = player.get_parent()
 @onready var musicPlayer: AudioStreamPlayer = hub.get_node("AudioStreamPlayer")
 
@@ -21,8 +22,12 @@ func showMenuButtons():
 	menuButtons.visible = true
 
 func reset():
-	print("received")
+	#print("received")
 	practiceToolsSection.visible = false
+	for child in practiceToolsSettings.get_children():
+		if child is BaseButton:
+			child.button_pressed = false
+	
 
 func _ready() -> void:
 	menuButtons.visible = true

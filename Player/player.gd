@@ -3,10 +3,10 @@ extends CharacterBody2D
 class_name Player
 
 const SPEED = 900.0
-const JUMP_VELOCITY = -1440.0
+const JUMP_VELOCITY = -2150.0
 var gravity = Vector2(0, 980)
 var doublegravity = Vector2(0, 1960)
-var highgravity = Vector2(0, 3920)
+var highgravity = Vector2(0, 3920*2.0)
 
 @export var coyote_duration: float = 0.12
 var coyote_timer: float = 0.0
@@ -16,7 +16,7 @@ var testlevel = preload("res://Levels/test_level.tscn")
 var tutorial = preload("res://Levels/tutorial.tscn")
 @onready var ui = $"CanvasLayer/UI"
 @onready var hub = get_parent()
-@onready var musicPlayer = hub.get_node("AudioStreamPlayer")
+@onready var musicPlayer: AudioStreamPlayer = hub.get_node("AudioStreamPlayer")
 
 var canjump: bool = false
 var currentobject = null
@@ -29,13 +29,15 @@ var fly: bool = false
 @warning_ignore("unused_parameter")
 
 func _physics_process(delta: float) -> void:
+	var wall_normal := get_wall_normal()
+	
 	# Add the gravity.
 	if is_on_floor():
 		coyote_timer = coyote_duration
 	elif not is_on_floor():
 		coyote_timer -= delta
-		if is_on_wall_only() and velocity.y >= 0:
-			velocity += gravity * delta
+		if is_on_wall_only() and velocity.y >= 0 and Input.is_action_pressed("Action"): #((wall_normal.x >= 0 and Input.is_action_just_pressed("Left")) or (wall_normal.x <= 0 and Input.is_action_just_pressed("Right"))):
+			velocity.y = 300
 		else:
 			velocity += highgravity * delta
 		if is_on_ceiling():
@@ -77,9 +79,12 @@ func _on_death_hitbox_body_entered(_body: Node2D) -> void:
 func reset(winner: bool = false):
 	get_tree().paused = false
 	Engine.time_scale = 1.0
+	musicPlayer.pitch_scale = 1.0
 	invincible = false
 	inf_jump = false
 	fly = false
+	
+	velocity = Vector2(0, 0)
 	
 	SignalBus.reset.emit()
 	print("broadcasted")
