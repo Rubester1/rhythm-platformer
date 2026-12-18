@@ -177,7 +177,7 @@ layout_mode = 0
 offset_right = 62.0
 offset_bottom = 45.0
 offset_transform_enabled = true
-offset_transform_position = Vector2(1845, 990)
+offset_transform_position = Vector2(1848, 990)
 theme_override_font_sizes/font_size = 32
 text = "v0.1"
 
