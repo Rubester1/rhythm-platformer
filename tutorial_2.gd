@@ -55,8 +55,8 @@ func _ready() -> void:
 		death,
 		"position:y",
 		-8030.0,
-		19
-	)
+		18.5
+	).set_ease(Tween.EASE_IN) # Does this even do anything to a linear lmao
 	
 
 func _on_lever_onsignal() -> void:
@@ -76,4 +76,4 @@ func _on_lever_2_onsignal() -> void:
 
 
 func _on_lever_3_onsignal() -> void:
-	var _falltween: Tweener = create_tween().tween_property($Death3, "position:y", -4000, 0.5).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	var _falltween: Tweener = create_tween().tween_property($Death3, "position:y", -4000, 1.0).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
