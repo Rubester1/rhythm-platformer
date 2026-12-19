@@ -561,10 +561,6 @@ text = "S/↓"
 position = Vector2(925, -8600)
 scale = Vector2(22.043156, 27.162373)
 
-[node name="Death" parent="." unique_id=723488720 instance=ExtResource("2_6i6ra")]
-position = Vector2(3515, 1031)
-scale = Vector2(448.00012, 66.075)
-
 [node name="Death2" parent="." unique_id=53460493 instance=ExtResource("2_6i6ra")]
 position = Vector2(2155, -1231)
 scale = Vector2(6.8000197, 5.399993)
@@ -584,6 +580,10 @@ scale = Vector2(35.481243, 10)
 [node name="Death6" parent="." unique_id=557789165 instance=ExtResource("2_6i6ra")]
 position = Vector2(6689, -7672.0005)
 scale = Vector2(16.87998, 17.6)
+
+[node name="Death" parent="." unique_id=723488720 instance=ExtResource("2_6i6ra")]
+position = Vector2(3515, 1031)
+scale = Vector2(448.00012, 66.075)
 
 [node name="Fake Wall8" parent="." unique_id=559760189 instance=ExtResource("11_ts1y5")]
 position = Vector2(7424, -6364.7495)

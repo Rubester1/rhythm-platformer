@@ -25,11 +25,22 @@ Bugfixes
 - Fixed a softlock in Up Top
 
 v0.1.2
-- Hopefully fixed desyncing with the rhythm blocks upon level load
+
+Small changes
 - Changed the visual of all death objects to distinguish them from red rhythm blocks
 - Renamed the "Load Level" button to "Play Level" because it makes more sense for the player that way
-- Changed some of Up Top's gameplay
+- Changed some of Up Top's gameplay again
+- Fixed another softlock in Up Top as well
+- Changed the control reminders in Up Top to use actual arrows because people kept getting confused
 
+Bugfixes
+- Hopefully fixed desyncing with the rhythm blocks upon level load
+
+v0.1.3
+Fixed Unicode arrows not loading
+Fixed first lever-removed-lava being layered above main lava
+Fixed Spacebar triggering practicetools buttons
+HOPEFULLY FIXED RHYTHM BLOCK DESYNC AGAIN??
 
 
 changes to make v0.2 - Visual Update
@@ -44,6 +55,7 @@ Small Changes
 - Added particles to make movement feel better
 - Added a customization button that lets you customize your character
 - Added Emotes
+- Added secret cosmetics for those who are first victors of levels
 
 Bugfixes
 

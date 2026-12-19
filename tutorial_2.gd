@@ -8,6 +8,7 @@ var tween
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Rhythm.previous_total_steps = -1
+	Rhythm.thisstep = 0
 	
 	Rhythm.bpm = 120
 	Rhythm.notes_pace = "1/1"

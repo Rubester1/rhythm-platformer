@@ -77,6 +77,7 @@ func _on_death_hitbox_body_entered(_body: Node2D) -> void:
 		reset()
 
 func reset(winner: bool = false):
+	Rhythm.thisstep = 0
 	get_tree().paused = false
 	Engine.time_scale = 1.0
 	musicPlayer.pitch_scale = 1.0
